@@ -1,0 +1,194 @@
+[
+    {
+        "id": "technovate-2026",
+        "name": "TECHNOVATE 2026",
+        "date": "2026-03-15",
+        "time": "10:00 AM - 6:00 PM",
+        "status": "upcoming",
+        "venue": "University Auditorium, Block A",
+        "shortDescription": "The flagship tech fest featuring hackathons, coding battles, and innovation showcases by the brightest minds of Chandigarh University.",
+        "fullDescription": "TECHNOVATE 2026 is Event Crew's premier technology festival, bringing together innovators, developers, and tech enthusiasts from across the region. This full-day extravaganza features a 12-hour hackathon, competitive coding battles, robotics demonstrations, AI/ML showcases, and keynote talks from industry leaders. With prizes worth ₹2,00,000 and networking opportunities with top recruiters, TECHNOVATE is where the future is built.",
+        "highlights": [
+            "12-hour Hackathon with ₹50,000 grand prize",
+            "Competitive coding battles across 3 difficulty tiers",
+            "Robotics & IoT live demonstrations",
+            "Industry keynote speakers from Google and Microsoft",
+            "Networking lounge with startup founders"
+        ],
+        "posterImage": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80",
+        "galleryImages": [
+            "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=600&q=80",
+            "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=600&q=80",
+            "https://images.unsplash.com/photo-1591115765373-5f9cf1da241c?w=600&q=80",
+            "https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=600&q=80"
+        ]
+    },
+    {
+        "id": "cultural-fiesta-spring",
+        "name": "Cultural Fiesta – Spring Edition",
+        "date": "2026-03-28",
+        "time": "4:00 PM - 10:00 PM",
+        "status": "upcoming",
+        "venue": "Open Air Theatre, CU Campus",
+        "shortDescription": "A vibrant celebration of art, dance, music, and drama — the spring edition of our legendary Cultural Fiesta.",
+        "fullDescription": "Cultural Fiesta – Spring Edition is an electrifying evening of performing arts and creative expression. Featuring competitive dance battles, live band performances, stand-up comedy, theatrical acts, and a grand fashion walk, this event transforms the Open Air Theatre into a spectacle of talent. Open to all CU students, this is where artists are born and legends are made.",
+        "highlights": [
+            "Inter-department dance battle championship",
+            "Live performances by regional bands",
+            "Stand-up comedy night with guest comedians",
+            "Theatre & drama showcase",
+            "Grand fashion walk finale"
+        ],
+        "posterImage": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800&q=80",
+        "galleryImages": [
+            "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600&q=80",
+            "https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=600&q=80",
+            "https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=600&q=80",
+            "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=600&q=80"
+        ]
+    },
+    {
+        "id": "startup-summit-live",
+        "name": "Startup Summit 2026",
+        "date": "2026-02-22",
+        "time": "9:00 AM - 5:00 PM",
+        "status": "ongoing",
+        "venue": "Innovation Hub, CU Tech Park",
+        "shortDescription": "🔴 LIVE NOW — A power-packed summit connecting student entrepreneurs with investors, mentors, and industry stalwarts.",
+        "fullDescription": "The Startup Summit 2026 is currently underway at CU's Innovation Hub! This high-energy summit brings together the brightest student entrepreneurs to pitch their ideas to a panel of investors and industry mentors. Featuring pitch competitions, startup showcases, fireside chats with successful founders, and speed mentoring sessions, this is the ultimate launchpad for student ventures.",
+        "highlights": [
+            "Pitch competition with ₹1,00,000 seed funding prize",
+            "Fireside chat with unicorn founders",
+            "Speed mentoring with 20+ industry experts",
+            "Startup expo showcasing 30+ student ventures",
+            "Investor networking dinner"
+        ],
+        "posterImage": "https://images.unsplash.com/photo-1559223607-a43c990c692c?w=800&q=80",
+        "galleryImages": [
+            "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=600&q=80",
+            "https://images.unsplash.com/photo-1551818255-e6e10975bc17?w=600&q=80",
+            "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&q=80",
+            "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=600&q=80"
+        ]
+    },
+    {
+        "id": "designathon-2025",
+        "name": "Designathon 2025",
+        "date": "2025-11-20",
+        "time": "10:00 AM - 8:00 PM",
+        "status": "past",
+        "venue": "Design Lab, Block C",
+        "shortDescription": "A 10-hour design marathon where 200+ creatives competed to craft stunning UI/UX solutions for real-world problems.",
+        "fullDescription": "Designathon 2025 was a landmark event that brought together 200+ designers and creatives for an intense 10-hour design sprint. Participants tackled real-world UX challenges provided by industry partners including Zomato, Paytm, and Flipkart. The event featured mentorship from senior designers, live critiques, and a grand showcase where the top 10 teams presented their solutions to a panel of design leaders.",
+        "highlights": [
+            "200+ participants from 15 departments",
+            "Real-world design briefs from Zomato, Paytm & Flipkart",
+            "Mentorship sessions with senior UX designers",
+            "Live critique rounds with industry experts",
+            "Winners awarded internship opportunities"
+        ],
+        "posterImage": "https://images.unsplash.com/photo-1531545514256-b1400bc00f31?w=800&q=80",
+        "galleryImages": [
+            "https://images.unsplash.com/photo-1558403194-611308249627?w=600&q=80",
+            "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=600&q=80",
+            "https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&q=80",
+            "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&q=80"
+        ]
+    },
+    {
+        "id": "beat-drop-night",
+        "name": "Beat Drop Night",
+        "date": "2025-10-05",
+        "time": "7:00 PM - 12:00 AM",
+        "status": "past",
+        "venue": "CU Sports Complex",
+        "shortDescription": "An unforgettable EDM night with DJ Azura headlining, 3000+ attendees, and a production setup that shook the campus.",
+        "fullDescription": "Beat Drop Night was the most electrifying music event of 2025 at Chandigarh University. Headlined by DJ Azura and featuring performances by three regional artists, this open-air EDM extravaganza drew 3000+ attendees. With a state-of-the-art sound system, pyrotechnics, LED visuals, and a massive stage setup, Beat Drop Night set a new benchmark for campus entertainment.",
+        "highlights": [
+            "Headlined by DJ Azura",
+            "3000+ attendees across 5 hours",
+            "State-of-the-art stage with pyrotechnics",
+            "LED visual mapping on 40ft screens",
+            "Food court with 15+ stalls"
+        ],
+        "posterImage": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800&q=80",
+        "galleryImages": [
+            "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&q=80",
+            "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=600&q=80",
+            "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&q=80",
+            "https://images.unsplash.com/photo-1571266028243-e4733b0f0bb0?w=600&q=80"
+        ]
+    },
+    {
+        "id": "leaders-conclave",
+        "name": "Leaders Conclave 2025",
+        "date": "2025-09-12",
+        "time": "10:00 AM - 4:00 PM",
+        "status": "past",
+        "venue": "University Convention Centre",
+        "shortDescription": "An exclusive leadership summit featuring TED-style talks, panel discussions, and workshops with 10+ industry leaders.",
+        "fullDescription": "Leaders Conclave 2025 was a premium leadership development event that brought together CEOs, founders, and thought leaders for a day of inspiration and learning. The event featured TED-style keynote talks, interactive panel discussions on topics like AI in business and future of work, and hands-on leadership workshops. Over 500 students attended, gaining invaluable insights and networking opportunities.",
+        "highlights": [
+            "Keynotes by 5 CEOs and founders",
+            "Panel discussion: AI & The Future of Work",
+            "Interactive leadership workshops",
+            "500+ student attendees",
+            "Networking sessions with industry leaders"
+        ],
+        "posterImage": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=800&q=80",
+        "galleryImages": [
+            "https://images.unsplash.com/photo-1560439514-4e9645039924?w=600&q=80",
+            "https://images.unsplash.com/photo-1591115765373-5f9cf1da241c?w=600&q=80",
+            "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=600&q=80",
+            "https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=600&q=80"
+        ]
+    },
+    {
+        "id": "sports-carnival-2025",
+        "name": "Sports Carnival 2025",
+        "date": "2025-08-18",
+        "time": "8:00 AM - 6:00 PM",
+        "status": "past",
+        "venue": "CU Sports Ground & Indoor Arena",
+        "shortDescription": "A massive inter-department sports extravaganza featuring 12 sports, 1500+ athletes, and a grand opening ceremony.",
+        "fullDescription": "Sports Carnival 2025 was the biggest sporting event of the academic year. Spanning the entire CU Sports Ground and Indoor Arena, this full-day carnival featured competitions across 12 sports including cricket, football, basketball, badminton, table tennis, athletics, and more. With 1500+ athletes competing across 40+ teams, a grand opening ceremony, and a closing night celebration, the event was a testament to Event Crew's unmatched organizational capability.",
+        "highlights": [
+            "12 sports across outdoor & indoor venues",
+            "1500+ student athletes from 40+ teams",
+            "Grand opening ceremony with torch relay",
+            "Celebrity guest appearance by Olympian athlete",
+            "Closing ceremony with awards night"
+        ],
+        "posterImage": "https://images.unsplash.com/photo-1461896836934-bd45ba8727cd?w=800&q=80",
+        "galleryImages": [
+            "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=600&q=80",
+            "https://images.unsplash.com/photo-1471295253337-3ceaaedca402?w=600&q=80",
+            "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600&q=80",
+            "https://images.unsplash.com/photo-1530549387789-4c1017266635?w=600&q=80"
+        ]
+    },
+    {
+        "id": "freshers-gala-2025",
+        "name": "Freshers' Gala 2025",
+        "date": "2025-07-25",
+        "time": "5:00 PM - 11:00 PM",
+        "status": "past",
+        "venue": "University Auditorium + Lawns",
+        "shortDescription": "The legendary welcome party for the Class of 2029 — dance, drama, music, and memories that last a lifetime.",
+        "fullDescription": "Freshers' Gala 2025 was the most anticipated welcome event for the incoming Class of 2029. Held across the University Auditorium and adjoining lawns, the evening was packed with dance performances, dramatic skits, a talent show, fashion walk, live music, and DJ night. Senior students mentored freshers throughout, creating bonds that would last their entire university journey. The event concluded with the crowning of Mr. & Ms. Fresher 2025.",
+        "highlights": [
+            "Welcome performances by senior students",
+            "Talent showcase: singing, dancing, comedy",
+            "Fashion walk competition",
+            "Mr. & Ms. Fresher 2025 coronation",
+            "DJ night with open dance floor"
+        ],
+        "posterImage": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=800&q=80",
+        "galleryImages": [
+            "https://images.unsplash.com/photo-1496024840928-4c417adf211d?w=600&q=80",
+            "https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?w=600&q=80",
+            "https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=600&q=80",
+            "https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=600&q=80"
+        ]
+    }
+]

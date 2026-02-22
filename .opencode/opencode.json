@@ -1,0 +1,10 @@
+{
+  "permission": {
+    "read": {
+      "/Users/surajkumar/Desktop/Event-Crew-Official/.opencode/get-shit-done/*": "allow"
+    },
+    "external_directory": {
+      "/Users/surajkumar/Desktop/Event-Crew-Official/.opencode/get-shit-done/*": "allow"
+    }
+  }
+}
