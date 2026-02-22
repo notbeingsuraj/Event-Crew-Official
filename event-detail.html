@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Event details – Event Crew, Chandigarh University.">
+    <title>Event Detail – Event Crew</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔴</text></svg>">
+</head>
+
+<body>
+
+    <!-- Mobile Overlay -->
+    <div class="mobile-overlay"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="navbar__inner">
+            <a href="index.html" class="navbar__logo">
+                <div class="navbar__logo-icon">EC</div>
+                Event<span>Crew</span>
+            </a>
+            <div class="navbar__links" id="nav-links">
+                <a href="index.html" class="navbar__link">Home</a>
+                <a href="about.html" class="navbar__link">About</a>
+                <a href="events.html" class="navbar__link active">Events</a>
+                <a href="gallery.html" class="navbar__link">Gallery</a>
+                <a href="contact.html" class="navbar__link">Contact</a>
+            </div>
+            <div class="navbar__hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Event Detail Content -->
+    <section class="section" style="padding-top: calc(var(--navbar-height) + var(--space-3xl));">
+        <div class="container container--narrow" id="event-detail">
+            <!-- Dynamic content loaded by events.js -->
+            <div style="text-align: center; padding: 4rem 0;">
+                <div
+                    style="width: 40px; height: 40px; border: 3px solid var(--grey-border); border-top-color: var(--red); border-radius: 50%; animation: spin 1s linear infinite; margin: 0 auto;">
+                </div>
+                <p style="color: var(--grey-text); margin-top: 1rem;">Loading event details...</p>
+                <style>
+                    @keyframes spin {
+                        to {
+                            transform: rotate(360deg);
+                        }
+                    }
+                </style>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <button class="lightbox__close" onclick="closeLightbox()">✕</button>
+        <img class="lightbox__img" id="lightbox-img" src="" alt="Gallery Image">
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <div class="footer__logo">Event<span>Crew</span></div>
+                    <p class="footer__desc">The official event management club of Chandigarh University. Turning visions
+                        into unforgettable experiences since 2021.</p>
+                    <div class="footer__socials">
+                        <a href="#" class="footer__social" aria-label="Instagram">📷</a>
+                        <a href="#" class="footer__social" aria-label="LinkedIn">💼</a>
+                        <a href="#" class="footer__social" aria-label="Twitter">🐦</a>
+                        <a href="#" class="footer__social" aria-label="YouTube">🎬</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Quick Links</h4>
+                    <a href="index.html" class="footer__link">Home</a>
+                    <a href="about.html" class="footer__link">About Us</a>
+                    <a href="events.html" class="footer__link">Events</a>
+                    <a href="gallery.html" class="footer__link">Gallery</a>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Events</h4>
+                    <a href="events.html" class="footer__link">Upcoming</a>
+                    <a href="events.html" class="footer__link">Ongoing</a>
+                    <a href="events.html" class="footer__link">Past Events</a>
+                    <a href="gallery.html" class="footer__link">Photo Gallery</a>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Contact</h4>
+                    <a href="mailto:eventcrew@cumail.in" class="footer__link">eventcrew@cumail.in</a>
+                    <a href="contact.html" class="footer__link">Get in Touch</a>
+                    <p class="footer__link" style="cursor: default;">Chandigarh University, Mohali, Punjab</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2026 Event Crew, Chandigarh University. All rights reserved.</p>
+                <p class="footer__credits">Crafted with ❤️ by <a href="#">Event Crew Tech Team</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/events.js"></script>
+</body>
+
+</html>

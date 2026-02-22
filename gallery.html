@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Photo gallery of Event Crew's past events at Chandigarh University.">
+    <title>Gallery – Event Crew</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔴</text></svg>">
+</head>
+
+<body>
+    <div class="mobile-overlay"></div>
+    <nav class="navbar scrolled" id="navbar">
+        <div class="navbar__inner">
+            <a href="index.html" class="navbar__logo">
+                <div class="navbar__logo-icon">EC</div>Event<span>Crew</span>
+            </a>
+            <div class="navbar__links" id="nav-links">
+                <a href="index.html" class="navbar__link">Home</a>
+                <a href="about.html" class="navbar__link">About</a>
+                <a href="events.html" class="navbar__link">Events</a>
+                <a href="gallery.html" class="navbar__link active">Gallery</a>
+                <a href="contact.html" class="navbar__link">Contact</a>
+            </div>
+            <div class="navbar__hamburger" id="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <span class="section-header__label hero-animate">Memories</span>
+            <h1 class="page-header__title hero-animate--delay-1">Event <span class="text-red">Gallery</span></h1>
+            <p class="page-header__subtitle hero-animate--delay-2">Relive the energy and excitement of our past events
+                through these captured moments.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="gallery-grid stagger-children" id="gallery-grid"></div>
+        </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <button class="lightbox__close" onclick="closeLightbox()">✕</button>
+        <img class="lightbox__img" id="lightbox-img" src="" alt="Gallery Image">
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <div class="footer__logo">Event<span>Crew</span></div>
+                    <p class="footer__desc">The official event management club of Chandigarh University.</p>
+                    <div class="footer__socials">
+                        <a href="#" class="footer__social" aria-label="Instagram">📷</a>
+                        <a href="#" class="footer__social" aria-label="LinkedIn">💼</a>
+                        <a href="#" class="footer__social" aria-label="Twitter">🐦</a>
+                        <a href="#" class="footer__social" aria-label="YouTube">🎬</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Quick Links</h4>
+                    <a href="index.html" class="footer__link">Home</a>
+                    <a href="about.html" class="footer__link">About Us</a>
+                    <a href="events.html" class="footer__link">Events</a>
+                    <a href="gallery.html" class="footer__link">Gallery</a>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Events</h4>
+                    <a href="events.html" class="footer__link">Upcoming</a>
+                    <a href="events.html" class="footer__link">Ongoing</a>
+                    <a href="events.html" class="footer__link">Past Events</a>
+                </div>
+                <div>
+                    <h4 class="footer__heading">Contact</h4>
+                    <a href="mailto:eventcrew@cumail.in" class="footer__link">eventcrew@cumail.in</a>
+                    <a href="contact.html" class="footer__link">Get in Touch</a>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2026 Event Crew, Chandigarh University. All rights reserved.</p>
+                <p class="footer__credits">Crafted with ❤️ by <a href="#">Event Crew Tech Team</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script>
+        const galleryData = [
+            { src: "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&q=80", full: "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1200&q=80", name: "Cultural Fiesta 2025" },
+            { src: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80", full: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200&q=80", name: "TECHNOVATE 2025" },
+            { src: "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=600&q=80", full: "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1200&q=80", name: "Beat Drop Night" },
+            { src: "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=600&q=80", full: "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=1200&q=80", name: "Leaders Conclave" },
+            { src: "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=600&q=80", full: "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=1200&q=80", name: "Keynote Session" },
+            { src: "https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=600&q=80", full: "https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=1200&q=80", name: "Freshers' Gala" },
+            { src: "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600&q=80", full: "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1200&q=80", name: "Music Night" },
+            { src: "https://images.unsplash.com/photo-1559223607-a43c990c692c?w=600&q=80", full: "https://images.unsplash.com/photo-1559223607-a43c990c692c?w=1200&q=80", name: "Startup Summit" },
+            { src: "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=600&q=80", full: "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=1200&q=80", name: "Sports Carnival" },
+            { src: "https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=600&q=80", full: "https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=1200&q=80", name: "Dance Battle" },
+            { src: "https://images.unsplash.com/photo-1531545514256-b1400bc00f31?w=600&q=80", full: "https://images.unsplash.com/photo-1531545514256-b1400bc00f31?w=1200&q=80", name: "Designathon 2025" },
+            { src: "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=600&q=80", full: "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=1200&q=80", name: "Closing Ceremony" }
+        ];
+        const grid = document.getElementById('gallery-grid');
+        grid.innerHTML = galleryData.map(item => `
+      <div class="gallery-item" onclick="openLightbox('${item.full}')">
+        <img src="${item.src}" alt="${item.name}" loading="lazy">
+        <div class="gallery-item__overlay"><span class="gallery-item__name">${item.name}</span></div>
+      </div>
+    `).join('');
+
+        function openLightbox(src) {
+            const lb = document.getElementById('lightbox');
+            document.getElementById('lightbox-img').src = src;
+            lb.classList.add('open');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('open');
+            document.body.style.overflow = '';
+        }
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+    </script>
+</body>
+
+</html>

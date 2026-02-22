@@ -93,7 +93,7 @@
     }
 
     50% {
-        box-shadow: 0 0 20px var(--red-glow), 0 0 40px rgba(230, 57, 70, 0.15);
+        box-shadow: 0 0 20px var(--red-glow), 0 0 40px rgba(177, 18, 38, 0.15);
     }
 }
 
